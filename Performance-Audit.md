@@ -8,7 +8,7 @@ Een goede website voldoet onder andere aan de 'Web Vitals metrics'.
 
 Ik heb drie testen gedaan die naar de performance kijken, ik heb mijn oude [middelbare school](https://vechtstedecollege.nl/) onderzocht. 
 
-#1. Lighthouse test
+# 1. Lighthouse test
 <img width="1121" alt="Scherm­afbeelding 2025-04-16 om 09 46 58" src="https://github.com/user-attachments/assets/f5ea26c4-924f-4015-88bd-e9257cc9530e" />
 
 Bevindingen over de problemen:
@@ -24,10 +24,14 @@ Passed audits:
 - Initial server response time was short Root document took 30 ms = De server reageer tijd was heel erg snel wat goed helpt voor de rest van de site die de server nodig heeft.
 - Efficiently encode images = geoptimaliseerde img's die laden sneller en gebruiken minder data.
 
-#2. Verschil desktop en mobile
+# 2. Verschil desktop en mobile
 
 De desktop versie is maar 9 puntjes beter. Dat valt opzich mee, maar er zijn wel maar 2 rode puntjes op desktop en wel meer passed audits. Waaronder de render blocking issues op mobile. Dit komt omdat een PC veel meer geheugen heeft om dat makkelijk en snel in te laden. Hetzelfde met de offscreen img's
 
 <img width="1129" alt="Scherm­afbeelding 2025-04-16 om 10 18 41" src="https://github.com/user-attachments/assets/63833546-3f03-4a10-8309-b569d4ce6ba6" />
 
 
+# 3. Pagespeed Insights
+Over het algemeen valt het mee, maar je ziet wel echt dat de desktop veel sneller is met laden.
+<img width="1098" alt="Scherm­afbeelding 2025-04-16 om 10 23 30" src="https://github.com/user-attachments/assets/3af5e89a-0206-4e0a-9eb7-6fc3646b71aa" />
+<img width="917" alt="Scherm­afbeelding 2025-04-16 om 10 26 05" src="https://github.com/user-attachments/assets/52156aa0-759c-4417-813a-a52a74e1365f" />
